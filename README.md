@@ -25,7 +25,8 @@ astrophysical parameters, so that a limit carries the astrophysical uncertainty 
 it away.
 
 It accompanies the paper *Seeing through the fog: astrophysical priors and the evidence for new physics
-in pulsar timing arrays* by T. Bringmann, C. Gordon and C. Tasillo (2026).
+in pulsar timing arrays* by T. Bringmann, C. Gordon and C. Tasillo,
+[arXiv:2611.23371](https://arxiv.org/abs/2611.23371).
 
 ## Install
 
@@ -202,7 +203,7 @@ say so and skip rather than failing on an import error.
 
 ## Citing
 
-Please cite the paper this package accompanies (T. Bringmann, C. Gordon and C. Tasillo 2026) together with the
+Please cite the paper this package accompanies (T. Bringmann, C. Gordon and C. Tasillo, [arXiv:2611.23371](https://arxiv.org/abs/2611.23371)) together with the
 software itself (see `CITATION.cff`). `binaryfog` builds on [holodeck](https://github.com/nanograv/holodeck)
 for the populations, on [`ceffyl`](https://github.com/astrolamb/ceffyl) for the shape of the data
 products, on [PTArcade](https://github.com/andrea-mitridate/PTArcade) for the new-physics model

@@ -46,3 +46,8 @@ references:
       - given-names: Carlo
         family-names: Tasillo
     year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2611.23371"
+        description: arXiv preprint
+    url: "https://arxiv.org/abs/2611.23371"
